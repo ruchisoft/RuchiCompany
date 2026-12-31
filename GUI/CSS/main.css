@@ -1,0 +1,237 @@
+
+BODY
+{
+    BACKGROUND-REPEAT: repeat-y;
+}
+
+TD
+{
+    FONT-FAMILY:  Tahoma;
+    FONT-SIZE: 8pt;
+    COLOR: #294c72;
+    
+    
+}
+
+.Content
+{
+	FONT-FAMILY: Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+    FONT-SIZE: 10pt;
+    line-height:1.5;
+ 
+    COLOR:  #000000;
+    text-align: justify;
+    
+    padding-left:10px;
+    
+}
+
+TD.btHead
+{
+    FONT-FAMILY: Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+    FONT-SIZE: 8pt;
+    COLOR: #6d3b84;
+}
+
+TD.btHeadWhite
+{
+    FONT-FAMILY: Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+    FONT-SIZE: 8pt;
+    COLOR: #6d3b84;
+    
+}
+
+TD.btSubHead
+{
+    FONT-FAMILY: Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+    FONT-SIZE: 8pt;
+    COLOR: #6d3b84;
+  
+}
+
+TD.btSubHeadWhite
+{
+    FONT-FAMILY: Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+    FONT-SIZE: 8pt;
+    COLOR: #6d3b84;
+   
+}
+
+TD.btNoLink
+{
+    FONT-FAMILY: Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+    FONT-SIZE: 8pt;
+    COLOR: #6d3b84;
+   
+    FONT-WEIGHT: bold
+}
+
+
+
+
+TD.Vhead
+{
+	FONT-FAMILY: Tahoma;
+    FONT-SIZE: 10pt;
+    height:30px;
+    COLOR:White;
+   background-image: url(../Image/footerbg.jpg);
+   background-repeat:repeat-y;
+   background-repeat:repeat-x;
+    FONT-WEIGHT: bold
+}
+
+B
+{
+    FONT-WEIGHT: bold;
+}
+
+
+.Contact
+{
+    FONT-FAMILY: Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+       font-size:14px;
+    color:Blue;
+    
+    TEXT-DECORATION: underline;
+}
+
+A
+{
+    FONT-FAMILY: Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+    COLOR: #294c72;
+    
+    TEXT-DECORATION: none
+}
+
+A.U
+{
+    FONT-FAMILY: Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+    COLOR: #6d3b84;
+   
+    TEXT-DECORATION: underline;
+}
+
+A.btHierarchy
+{
+    FONT-FAMILY: Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+    COLOR: #6d3b84;
+    
+    TEXT-DECORATION: none
+}
+
+.btHierarchy
+{
+    FONT-FAMILY: Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+    FONT-SIZE: 8pt;
+    COLOR: #6d3b84;
+    
+    TEXT-DECORATION: none
+}
+
+.btElement
+{
+    FONT-FAMILY: Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+    FONT-SIZE: 8pt;
+    COLOR: #6d3b84;
+   
+    BACKGROUND-COLOR: #E6E6E6;
+    FONT-WEIGHT:bold;
+    TEXT-DECORATION: none
+}
+
+.topLink
+{
+	font-family: Tahoma;
+	font-size: 8px;
+	
+    COLOR: #6d3b84;
+    text-align:right;
+	
+	
+}
+a.topLink
+{
+	font-family: Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+	font-size: 7pt;
+    COLOR: #6d3b84;
+	
+	font-weight:bold;
+	
+}
+a.topLink:hover 
+{
+	font-family: Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+	font-size: 7pt;
+    COLOR: #6d3b84;
+	
+}
+
+
+.fLink
+{
+	font-family: Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+	font-size: 7pt;
+    COLOR: #6d3b84;
+	
+	font-weight:bold;
+	
+}
+a.fLink
+{
+	font-family: Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+	font-size: 7pt;
+    COLOR:Green;
+	
+	font-weight:bold;
+	
+}
+a.fLink:hover 
+{
+	font-family: Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+	font-size: 7pt;
+    COLOR:#ffffff;
+	
+}
+
+
+.lefthead
+{
+    COLOR: #6d3b84;
+   
+    FONT-FAMILY: Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+    FONT-SIZE: 8pt;
+    TEXT-DECORATION: none;
+}
+
+:hover.lefthead
+{
+    COLOR: #6d3b84;
+    
+    FONT-FAMILY: Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+    FONT-SIZE: 8pt;
+    FONT-STYLE: normal;
+    TEXT-DECORATION: none;
+}
+
+H1 
+{
+	FONT-WEIGHT: normal; 
+	FONT-SIZE: 20px; 
+	PADDING-BOTTOM: 14px; 
+	MARGIN: 0px; 
+    COLOR: #6d3b84;
+	PADDING-TOP: 0px; 
+	FONT-FAMILY:Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+}
+H2
+{
+	FONT-WEIGHT: normal; 
+	FONT-SIZE: 10px; 
+	MARGIN: 0px; 
+    COLOR: #6d3b84;
+	
+	PADDING-TOP: 0px; 
+	FONT-FAMILY: Tahoma, Verdana, Helvetica, Arial, Sans-serif;
+	border-left: #9B4302 5px solid;
+}

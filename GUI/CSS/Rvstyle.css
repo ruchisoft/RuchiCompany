@@ -1,0 +1,498 @@
+/* CSS Document */
+body {
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+	/*background-color: #333333;*/
+	background-image:url(../images/bkground-5.jpg);
+	
+}
+a:link {
+	color: #333333;
+	text-decoration:none;
+}
+a:visited {
+	color: #333333;
+	text-decoration:none;
+}
+a:hover {
+	color: #A70D05;
+	text-decoration:underline;
+}
+a:active {
+	color: #333333;
+	text-decoration:none;
+}
+.linka:link {
+	color: #ffffff;
+	text-decoration:none;
+}
+.linka:visited {
+	color: #ffffff;
+	text-decoration:none;
+}
+.linka:hover {
+	color: #FFFF00;
+	text-decoration:underline;
+}
+.linka:active {
+	color: #ffffff;
+	text-decoration:none;
+}
+.link1a:link {
+	color: #003F76;
+	text-decoration:none;
+}
+.link1a:visited {
+	color: #003F76;
+	text-decoration:none;
+}
+.link1a:hover {
+	color: #A70D05;
+	text-decoration:underline;
+}
+.link1a:active {
+	color: #003F76;
+	text-decoration:none;
+}
+.linkBluea:link {
+	color: #0545cb;
+	text-decoration:none;
+}
+.linkBluea:visited {
+	color: #0545cb;
+	text-decoration:none;
+}
+.linkBluea:hover {
+	color: #A70D05;
+	text-decoration:underline;
+}
+.linkBluea:active {
+	color: #0545cb;
+	text-decoration:none;
+}
+.MainTableRV{
+width:944px;
+}
+.TdLogoRV{
+width:266px;
+background-color:#efefef;
+vertical-align:bottom;
+padding-bottom:3px;
+text-align:center;
+}
+.TdHeaderRV{
+background-color:#efefef;
+width:678px;
+height:55px;
+vertical-align:top;
+text-align:right;
+
+}
+.TdMenuRV{
+height:25px;
+width:678px;
+text-align:right;
+}
+.TopMenuRV{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:11px;
+font-weight:bold;
+color:#333333;
+height:25px;
+text-align:right;
+}
+.WelcomeTextRV{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:13px;
+font-weight:bold;
+color:#8C0400;
+}
+.NewsTextRV{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:13px;
+font-weight:bold;
+color: #cc0000;
+}
+.NormalTextRV{
+font-family:Arial, Helvetica, sans-serif;
+font-size:12px;
+color:#666666;
+text-align:justify;
+line-height:20px;
+}
+.HomeTextRV{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:11px;
+color:#464813;
+text-align:justify;
+line-height:16px;
+font-weight:bold;
+}
+.ProductsTextRV{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:11px;
+color:#666666;
+text-align:justify;
+line-height:20px;
+}
+.Text11pxRV{
+font-family:Arial, Helvetica, sans-serif;
+font-size:11px;
+color:#333333;
+text-align:justify;
+}
+.RedTextRV{
+font-family:Arial, Helvetica, sans-serif;
+font-size:12px;
+color:#8C0400;
+font-weight:bold;
+}
+.DdlRedTextRV{
+font-family: Verdana;
+font-size:12px;
+color:#8C0400;
+}
+.StarTextRV{
+font-family:Arial, Helvetica, sans-serif;
+font-size:12px;
+color: Red;
+font-weight:bold;
+}
+.BlueTextRV{
+font-family:Arial, Helvetica, sans-serif;
+font-size:12px;
+color:#003F76;
+font-weight:bold;
+}
+.BlueTextNewRV{
+font-family:Arial, Helvetica, sans-serif;
+font-size:11px;
+color:#003F76;
+font-weight:bold;
+}
+.RedText11pxRV{
+font-family:Arial, Helvetica, sans-serif;
+font-size:11px;
+color:#8C0400;
+font-weight:bold;
+}
+.TaglineRV{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:11px;
+color:#333333;
+height:25px;
+text-align:right;
+}
+.TdHeight10pxRV{
+height:10px;
+}
+.TdHeight5pxRV{
+height:5px;
+}
+.TdHeight25pxRV{
+height:25px;
+}
+.TdHeight35pxRV{
+height:35px;
+}
+.TableTopMenuRV{
+width:99%;
+}
+.Table100RV{
+width:100%;
+}
+.TdMenuEdgeRV{
+width:2%;
+height:25px;
+}
+.TdMenuEdgeRightRV{
+width:73%;
+height:25px;
+background-image:url(../image/MenuBg.jpg);
+}
+.TdMenuEdgeRight1RV{
+width:15%;
+height:25px;
+background-image:url(../image/MenuBg.jpg);
+}
+.TdMenuEdgeRight2RV{
+width:10%;
+height:25px;
+background-image:url(../image/MenuBg.jpg);
+}
+.MenuRV{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:11px;
+font-weight:bold;
+color:#ffffff;
+height:25px;
+}
+.TextBoxRV{
+width:85px;
+height:10px;
+font-family:Arial, Helvetica, sans-serif;
+font-size:11px;
+color:#333333;
+}
+.TdSerchButtonRV{
+width:66px;
+height:18px;
+background-image:url(../images/search.jpg);
+background-repeat:no-repeat;
+text-align:center;
+}
+.BgDarkGrayRV{
+background-color:#5F6C82;
+}
+.BgRedRV{
+background-color:#8A0806;
+height:3px;
+}
+.TdHeight8pxRV{
+height:8px;
+}
+.TdHeight100pxRV{
+height:100px;
+}
+.TdHeight40pxRV{
+height:40px;
+}
+.TdHeight1pxRV{
+height:1px;
+}
+.BgGradLine{
+height:27px;
+background-image:url(../images/line_bg.jpg);
+}
+.TdLeftMenuRV{
+width:212px;
+vertical-align:top;
+}
+.TdBgRedRV{
+height:25px;
+background-image:url(../images/bg_red.jpg);
+text-align:center;
+}
+.TdBgBlueRV{
+height:25px;
+background-image:url(../images/bg_blue.jpg);
+text-align:center;
+}
+.TdBgGray1RV{
+height:25px;
+background-image:url(../images/bg_gray1.jpg);
+text-align:center;
+}
+.TdBgGrayRV{
+background-image:url(../images/bg_gray.jpg);
+}
+.BgLightGrayRV{
+background-image:url(../images/bg_lightgray.jpg);
+}
+.TableLeftMenuTd1RV{
+width:24px;
+}
+.TableLeftMenuTd2RV{
+width:18px;
+}
+.TableLeftMenuTd3RV{
+width:153px;
+padding-left:3px;
+}
+.TableLeftMenuTd4RV{
+width:17px;
+}
+.TdRightContactRV{
+width:732px;
+vertical-align:top;
+}
+.TableBorderRV{
+border-bottom:1px solid #cccccc;
+border-left:1px solid #cccccc;
+border-right:1px solid #cccccc;
+border-top:1px solid #cccccc;
+}
+.TdFooterRV{
+height:25px;
+background-image:url(../images/footerbg.jpg);
+}
+.TextFooterRV{
+font-family:Arial, Helvetica, sans-serif;
+font-size:11px;
+color:#ffffff;
+text-align:right;
+}
+.TextFooterIndexRV{
+font-family:Arial, Helvetica, sans-serif;
+font-size:11px;
+color:#ffffff;
+text-align:right;
+padding-right:5px;
+background-color:#333333;
+}
+.BgIndexRV{
+background-image:url(../images/index_bg2.jpg);
+}
+.ButtonIndexRV{
+background-image:url(../images/index_button1.png);
+}
+.ContactButtonRV{
+background-image:url(../images/contactbutton.png);
+}
+.UnderConTextRV{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:13px;
+font-weight:bold;
+color:#000000;
+}
+/*Begin New Design CSS */
+.HomeWelcomeTextRV{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:27px;
+font-style:normal;
+color:#FFFFFF;
+}
+.HomeNormalTextRV{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:11px;
+font-style:normal;
+color:#FFFFFF;
+}
+.HomeNormalTextYellowRV{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:11px;
+font-weight:bold;
+color: #003366;
+}
+.PaddingLeft50RV
+{
+	padding-left:50px;
+}
+.PaddingLeft5RV
+{
+	padding-left:5px;
+}
+.PaddingLeft10RV
+{
+	padding-left:10px;
+}
+.PaddingRight10RV
+{
+	padding-Right:10px;
+}
+.ContactTextRV{
+font-family:Arial, Helvetica, sans-serif;
+font-size:11px;
+color:#333333;
+text-align:left;
+}
+.NewHomeTextRV{
+font-family: Book Antiqua;
+font-size:12px;
+color:#3b361d;
+text-align:justify;
+line-height:20px;
+}
+.Tdwidht15
+{
+	width:15%;
+}
+.Tdwidht20
+{
+	width:20%;
+}
+.Tdwidht25
+{
+	width:25%;
+}
+.Tdwidht35
+{
+	width:35%;
+	padding-right:5px;
+}
+.TdRowBg
+{
+	background-color:#e2e3e3;
+}
+.TdProducts
+{
+	width:33%;
+	text-align: center;
+}
+.TextMobileNameRV
+{
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:16px;
+	font-weight:bold;
+	color:#003F76;
+}
+.Tdwidth40
+{
+	width:40%;
+}
+.Tdwidth50
+{
+	width:50%;
+}
+.Tdwidth60
+{
+	width:60%;
+}
+.RedHeading {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #d31215;
+	font-weight:bold;
+}
+.RedHeading1 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #d31215;
+}
+.Text{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:11px;
+color:#333333;
+text-align:justify;
+}
+.Text1{
+font-family:Arial, Helvetica, sans-serif;
+font-size:12px;
+color: #000033;
+font-weight:bold;
+}
+.Borderleft{
+border-left:1px solid #666666;
+}
+.TextWhite{
+font-family:Arial, Helvetica, sans-serif;
+font-size:12px;
+color:#ffffff;
+font-weight:bold;
+}
+.sitemapBg
+{
+	background-color:#efefef;
+}
+
+
+
+.linkVa:link {
+	color: #ffffff;
+	text-decoration:none;
+}
+.linkVa:visited {
+	color: #ffffff;
+	text-decoration:none;
+}
+.linkVa:hover {
+	color: #ffffff;
+	text-decoration:underline;
+}
+.linkVa:active {
+	color: #003F76;
+	text-decoration:underline;
+}
+/*End New Design CSS */

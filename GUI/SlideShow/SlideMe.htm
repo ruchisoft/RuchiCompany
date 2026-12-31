@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head>
+    <title></title>
+  
+     
+     <script type="text/javascript" src="jquery.min.js"></script>
+
+<script type="text/javascript" src="fadeslideshow.js"></script>
+
+<script type="text/javascript">
+
+    var mygallery2 = new fadeSlideShow({
+        wrapperid: "fadeshow2", //ID of blank DIV on page to house Slideshow
+        dimensions: [200, 170], //width/height of gallery in pixels. Should reflect dimensions of largest image
+        imagearray: [
+		["../Image/banner.gif", "#", "", "Nothing beats relaxing next to the pool when the weather is hot."],
+		["../Image/FreeQuote.png", "http://en.wikipedia.org/wiki/Cave", "_self", "Some day I'd like to explore these caves!"],
+		["../Image/banner1.gif"],
+		["../Image/logo.gif", "#", "", "What a beautiful scene with everything changing colors."] //<--no trailing comma after very last image element!
+	],
+        // displaymode: { type: 'manual', pause: 2500, cycles: 0, wraparound: false },
+        displaymode: { type: 'auto', pause: 2500, cycles: 0, wraparound: false },
+        persist: false, //remember last viewed slide and recall within same session?
+        fadeduration: 500, //transition duration (milliseconds)
+        descreveal: "always"
+       // togglerid: "fadeshow2toggler"
+    })
+
+</script>
+</head>
+<body>
+
+<div id="Div1" 
+        
+        
+        style="border-style: none; border-color: #008000;width:202px;text-align:center; background-color: #800000; color: #FFFFFF; font-weight: bold;">Projects</div>
+        
+<div id="fadeshow2" 
+        style="border-style: none solid solid solid; border-width: 1px; border-color: #008000;">fbgf</div>
+
+<!--<div id="fadeshow2toggler" style="width:250px; text-align:center; margin-top:10px">
+<a href="#" class="prev"><img src="http://i31.tinypic.com/302rn5v.png" style="border-width:0" /></a>  <span class="status" style="margin:0 50px; font-weight:bold"></span> <a href="#" class="next"><img src="http://i30.tinypic.com/lzkux.png" style="border-width:0" /></a>
+</div>-->
+</body>
+</html>

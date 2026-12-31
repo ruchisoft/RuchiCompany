@@ -1,0 +1,192 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPageChild.master.cs" Inherits="MasterPageChild" %>
+<%@ Register src="User Control/WebMeet.ascx" tagname="WebMeet" tagprefix="uc2" %> 
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+  <!-- KDS CSS Files -->
+  <link href="assets/vendor/animate.css/animate.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <!-- Main CSS File -->
+  <link href="assets/css/style.css" rel="stylesheet">
+<script type="text/JavaScript">
+    function addfav() {
+        if (document.all) {
+            window.external.AddFavorite
+      ("http://www.RuchiSoft.com", "Software Development Company")
+        }
+    }
+</script>
+</head>
+<body>
+<form id="form" runat="server">
+  <section id="topbar" class="fixed-top d-flex align-items-center">
+    <div class="container d-flex justify-content-center justify-content-md-between">
+      <div class="contact-info d-flex align-items-center">
+        <i class="bi bi-envelope d-flex align-items-center"><a href="mailto:contact@example.com">info@ruchisoft.com</a></i>
+        <i class="bi bi-card-checklist d-flex align-items-center ms-4 blink_text"><a href="Quote.aspx" class="">Get A Free Quote</a></i>
+      </div>
+      <div class="social-links d-none d-md-flex">
+        <a href="#" class="twitter"><i class="bi bi-twitter"></i></a>
+        <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></i></a>
+      </div>
+    </div>
+  </section>
+  <!-- ======= Header ======= -->
+  <header id="header" class="fixed-top d-flex align-items-center">
+    <div class="container d-flex align-items-center justify-content-between">
+      
+      <div class="logo">
+        <h1><a href="index.aspx">
+        <img src="Image/logo.jpg" />
+        Ruchi<span>Soft
+        </span></a></h1>
+        <!-- Uncomment below if you prefer to use an image logo -->
+        <!-- <a href="index.html"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>-->
+      </div>
+
+      <nav id="navbar" class="navbar">
+        <ul>
+          <li><a class="nav-link scrollto active" href="index.aspx">Home</a></li>
+          <li><a class="nav-link scrollto" href="aboutus.aspx">About</a></li>
+          <li class="dropdown"><a href="#"><span>Services</span> <i class="bi bi-chevron-down"></i></a>
+						<ul>             
+             				<li><a href="#" class="">Web Development</a></li>
+                            <li><a href="#">IoT Services</a></li>
+                            <li><a href="#">UI/UX Design</a></li>
+                            <li><a href="#">Mobile Apps</a></li>
+                            <li><a href="#">Digital Marketing</a></li>
+                            <li><a href="#">Branding</a></li>
+                            <li><a href="#">Idea Protyping</a></li>
+                            <li><a href="#">IT Consultancy</a></li>
+							<li><a href="#">Software Migration</a></li>
+						</ul>
+          </li>          
+          <li><a class="nav-link scrollto" href="http://ruchisoft.com/#portfolio">Portfolio</a></li>
+          <li><a class="nav-link scrollto" href="Career.aspx">Careers</a></li>
+          <li><a class="nav-link scrollto" href="#">Case Studies</a></li>
+          <li><a class="nav-link scrollto" href="ContactUs.aspx">Contact</a></li>
+        </ul>
+        <i class="bi bi-list mobile-nav-toggle"></i>
+      </nav><!-- .navbar -->
+
+    </div>
+  </header><!-- End Header -->
+
+			<div id="">
+				<asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                  
+                  </asp:ContentPlaceHolder>
+			</div>
+               
+                  <%--DIV Starts Here--%>
+                  <main id="main">
+                  <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+                  
+                  </asp:ContentPlaceHolder>
+                  </main>
+                  <%-- DIV Ends Here --%>
+        
+	  
+	  <!-- ======= Footer ======= -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3 col-md-6">
+            <div class="footer-info">
+              <h3>RuchiSoft</h3>
+              <p>K-446, Rajapuri, New Delhi<br/>India&nbsp;-&nbsp;110058<br/>
+                
+                
+                <strong>Email :</strong> info@ruchisoft.com<br>
+              </p>
+              <div class="social-links mt-3">
+                <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
+                <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
+                <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>
+                <a href="#" class="google-plus"><i class="bx bxl-skype"></i></a>
+                <a href="#" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6 footer-links">
+            <h4>Useful Links</h4>
+            <ul>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Home</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">About us</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Services</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Terms of service</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#">Privacy policy</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6 footer-links">
+            <h4>Our Services</h4>
+            <ul>
+                <li><a href="#" >Web Development</a></li>
+                <li><a href="#">IoT Services</a></li>
+                <li><a href="#">Mobile Apps</a></li>
+                <li><a href="#">Idea Protyping</a></li>
+				<li><a href="#">Software Migration</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-4 col-md-6 footer-newsletter">
+            <h4>Request For a Web Meeting</h4>  
+		
+			<uc2:WebMeet ID="WebMeet" runat="server" />
+		  </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="copyright">
+        &copy; Copyright <strong><span>RuchiSoft</span></strong>. All Rights Reserved<br>		
+		<asp:Label ID="lblIP" runat="server" ForeColor="#ffffff"></asp:Label>
+      </div>
+    </div>
+  </footer><!-- End Footer -->
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+</form>
+ <!-- KDS JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/purecounter/purecounter.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+<!-- Default Statcounter code for RuchiSoft
+http://ruchisoft.com;http://ruchisoft.in -->
+<script type="text/javascript">
+    var sc_project = 6744759;
+    var sc_invisible = 1;
+    var sc_security = "b3cf64d1"; 
+</script>
+<script type="text/javascript" src="https://www.statcounter.com/counter/counter.js" async></script>
+<noscript><div class="statcounter"><a title="Web Analytics"
+href="https://statcounter.com/" target="_blank">
+<img class="statcounter" src="https://c.statcounter.com/6744759/0/b3cf64d1/1/" alt="Web Analytics"></a></div></noscript>
+<!-- End of Statcounter Code -->
+</body>
+</html>

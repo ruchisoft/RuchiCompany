@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "GUI", "GUI\", "{C824F021-A2C6-4D95-8B62-4F65DD9C683E}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.0"
+		ProjectReferences = ""
+		Debug.AspNetCompiler.VirtualPath = "/GUI"
+		Debug.AspNetCompiler.PhysicalPath = "GUI\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\GUI\"
+		Debug.AspNetCompiler.Updateable = "false"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/GUI"
+		Release.AspNetCompiler.PhysicalPath = "GUI\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\GUI\"
+		Release.AspNetCompiler.Updateable = "false"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "1611"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|.NET = Debug|.NET
+		Debug|Any CPU = Debug|Any CPU
+		Debug|Mixed Platforms = Debug|Mixed Platforms
+		Release|.NET = Release|.NET
+		Release|Any CPU = Release|Any CPU
+		Release|Mixed Platforms = Release|Mixed Platforms
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C824F021-A2C6-4D95-8B62-4F65DD9C683E}.Debug|.NET.ActiveCfg = Debug|.NET
+		{C824F021-A2C6-4D95-8B62-4F65DD9C683E}.Debug|.NET.Build.0 = Debug|.NET
+		{C824F021-A2C6-4D95-8B62-4F65DD9C683E}.Debug|Any CPU.ActiveCfg = Debug|.NET
+		{C824F021-A2C6-4D95-8B62-4F65DD9C683E}.Debug|Mixed Platforms.ActiveCfg = Debug|.NET
+		{C824F021-A2C6-4D95-8B62-4F65DD9C683E}.Debug|Mixed Platforms.Build.0 = Debug|.NET
+		{C824F021-A2C6-4D95-8B62-4F65DD9C683E}.Release|.NET.ActiveCfg = Debug|.NET
+		{C824F021-A2C6-4D95-8B62-4F65DD9C683E}.Release|.NET.Build.0 = Debug|.NET
+		{C824F021-A2C6-4D95-8B62-4F65DD9C683E}.Release|Any CPU.ActiveCfg = Debug|.NET
+		{C824F021-A2C6-4D95-8B62-4F65DD9C683E}.Release|Mixed Platforms.ActiveCfg = Debug|.NET
+		{C824F021-A2C6-4D95-8B62-4F65DD9C683E}.Release|Mixed Platforms.Build.0 = Debug|.NET
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

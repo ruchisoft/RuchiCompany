@@ -1,0 +1,8 @@
+bin\Release\BLL.dll
+bin\Release\BLL.pdb
+bin\Release\DAL.dll
+bin\Release\DAL.pdb
+obj\Release\ResolveAssemblyReference.cache
+obj\Release\BLL.dll
+obj\Release\BLL.pdb
+obj\Debug\ResolveAssemblyReference.cache

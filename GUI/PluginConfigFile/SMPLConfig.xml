@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<SendMailPluginConfig>
+    <MailServerType>SMTP</MailServerType>
+    <ProtocolType>SMTP</ProtocolType>
+    <MailServerIp>mail.ruchisoft.com</MailServerIp>
+    <PortNumber>25</PortNumber>
+    <ContentType>1</ContentType>
+    <Authentication> 
+            <Type>1</Type>
+        <AuthenticationParameters>
+            <Login>contact@ruchisoft.com</Login>
+            <Password>Contact@123</Password>
+        </AuthenticationParameters>
+    </Authentication>
+    <SendMailParameters>
+            <TimeOut>60</TimeOut>
+    </SendMailParameters>
+</SendMailPluginConfig>
+
