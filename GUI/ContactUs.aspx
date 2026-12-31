@@ -2,12 +2,12 @@
 
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder1" Runat="Server">
- <section id="kds-slider">
+    <section id="kds-slider">
 </section>
 </asp:Content>
 
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder2" Runat="Server">
-<head>
+    <head>
   <title>RuchiSoft –  IT Solutions Design & Delivery  | IT Enabled Services | ITES | Expert in IT Consulting| Website Request Proposal </title>
 <meta name="description" content="RuchiSoft is a offshore software development  firm specialized in application development and migration using microsoft .net technologies" />
 <meta name="keywords" content="software development,offshore software development,website development, MVC tier architecture , Webservice , WCF , WPF , Silverlight Ajax JQuery"  />
@@ -28,41 +28,29 @@
         	<div class="row">
             <div class="col-lg-7"> 
           <div class="row kds-s">
-            <div class="col-lg-6  info-wrap">
-              <h5>Services Related Queries</h4>
-              <p>
-Please direct questions or comments about this site to :
-<a href="mailto:services@ruchisoft.com" target="_blank">services@ruchisoft.com</a></p>
-            </div>
-            <div class="col-lg-6  info-wrap">
+
+            <div class="col-lg-12  info-wrap">
               <h5>General Enquiries</h5>
               <p>
 We will be pleased to answer your common queries here :
   <a href="mailto:info@ruchisoft.com" target="_blank">info@ruchisoft.com</a></p>
             </div>
+
+		&nbsp;&nbsp;
 			
-			<div class="col-lg-6  info-wrap">
-              <h5>Technical Queries</h5>
-              <p>Our technical support team is available here :
-              <a href="mailto:techsupport@ruchisoft.com" target="_blank">techsupport@ruchisoft.com</a></p>
+			<div class="col-lg-12  info-wrap">
+              <h5>Quick Connect</h5>
+              <p>We lookout for Domestic/International Alliances and Partnerships. For quick sync on your software requirment, feel free to call us :
+              <a href="tel:+919289901628" target="_blank">+91 92899 01628</a></p>
             </div>
-			<div class="col-lg-6  info-wrap">
-              <h5>Marketing / Communications</h5>
-              <p>Please direct sponsorship requests to :
-              <a href="mailto:sponsorships@ruchisoft.com" target="_blank">sponsorships@ruchisoft.com</a></p>
-            </div>
-			
-			
-			<div class="col-lg-6  info-wrap">
+            
+           	&nbsp;&nbsp;	
+
+            <div class="col-lg-12  info-wrap">
               <h5>Career Opportunities</h5>
               <p>To explore job opportunities at RuchiSoft Consulting, please see our careers section. For all other inquiries :
               <a href="mailto:jobs@ruchisoft.com" target="_blank">jobs@ruchisoft.com</a></p>
-            </div>			
-			<div class="col-lg-6  info-wrap">
-              <h5>Partnerships - Alliances</h5>
-              <p>We lookout for Domestic/International Alliances and Partnerships. For info on partnership or alliance opportunities write us to :
-              <a href="mailto:alliances@ruchisoft.com" target="_blank">alliances@ruchisoft.com</a></p>
-            </div>
+            </div>	
 			
           </div>
         

@@ -199,7 +199,7 @@ Our developers have updated themselves with latest technologies to serve their c
             <div class="icon-box">
               <i class="bi bi-briefcase"></i>
               <h4><a href="#">Technology Integration</a></h4>
-              <p>We help you manage your business more effectively and cost efficient by automating your different activities. We ensure seamless integration of the software with your ERP, CRM, ECM and other business systems</p>
+              <p style="text-align:justify;">We help to manage your business  effectively and cost efficient by automating  different activities. We ensure seamless integration of the software with your ERP, CRM, ECM and other business systems</p>
             <a href="services.aspx" class="btn-default btn">Read More</a>
 			</div>
           </div>
@@ -207,7 +207,7 @@ Our developers have updated themselves with latest technologies to serve their c
             <div class="icon-box">
               <i class="bi bi-card-checklist"></i>
               <h4><a href="#">Websites and Portals</a></h4>
-              <p>RuchiSoft has been a leader in creating successful e-commerce websites and custom softwares with exceptional user-friendly features and 
+              <p style="text-align:justify;">RuchiSoft has been a leader in creating successful e-commerce websites and custom softwares with exceptional user-friendly features and 
                     its compatibility on major search engines</p>
                 <a href="services.aspx" class="btn-default btn">Read More</a>
             </div>
@@ -216,7 +216,7 @@ Our developers have updated themselves with latest technologies to serve their c
             <div class="icon-box">
               <i class="bi bi-bar-chart"></i>
               <h4><a href="#">Development Outsourcing</a></h4>
-              <p>Think of delivery not Activity. Outsource your activities from the initial planning stages to the final completed product. Our resources are eager to help clients to create software products within budget and time.</p>
+              <p style="text-align:justify;">Think of delivery not Activity. Outsource your activities from the initial planning stages to the final completed product. Our resources are eager to help clients to create software products within budget and time.</p>
             <a href="services.aspx" class="btn-default btn">Read More</a>
 			</div>
           </div>

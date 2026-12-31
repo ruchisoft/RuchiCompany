@@ -8,8 +8,11 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16x16.png">
   <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
   <!-- KDS CSS Files -->
@@ -26,7 +29,7 @@
     function addfav() {
         if (document.all) {
             window.external.AddFavorite
-      ("http://www.RuchiSoft.com", "Software Development Company")
+      ("https://RuchiSoft.com", "Software Development Company")
         }
     }
 </script>
@@ -40,6 +43,7 @@
         <i class="bi bi-card-checklist d-flex align-items-center ms-4 blink_text"><a href="Quote.aspx" class="">Get A Free Quote</a></i>
       </div>
       <div class="social-links d-none d-md-flex">
+       <b> +91 92899 01628 &nbsp;</b>
         <a href="#" class="twitter"><i class="bi bi-twitter"></i></a>
         <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
         <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
@@ -114,9 +118,11 @@
               <p>K-446, Rajapuri, New Delhi<br/>India&nbsp;-&nbsp;110058<br/>
                 
                 
-                <strong>Email :</strong> info@ruchisoft.com<br>
+                <strong>Email :</strong> info@ruchisoft.com<br />
+                <strong>Phone :</strong> +91 92899 01628<br />
               </p>
               <div class="social-links mt-3">
+            
                 <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
                 <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
                 <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>
